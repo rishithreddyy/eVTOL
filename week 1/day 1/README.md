@@ -6,7 +6,7 @@ UAV - Unmanned Aerial Vehicle
 It is an aircraft that operates without a pilot onboard. It is either controlled remotely by a human operator or flies autonomously using onboard sensors and navigation systems.
 Eg - Military survillance drones, Delivery drones, Agricultural spraying drones
 
-**Terminologies related to UAV**
+## Terminologies related to UAV
 1. UAV - Unmanned Aerial Vehicle  
 2. UAS - Unmmaned Aircraft System / Uncrewd Aircraft System, the complete system which includes parts like UAV, GCS  
 3. GCS - Ground Control Station, used to monitor and control the aircraft  
@@ -14,7 +14,7 @@ Eg - Military survillance drones, Delivery drones, Agricultural spraying drones
 5.  eVTOL - electric Vertical Take-Off and Landing aircraft  
 6. VTOL - Vertical Take-Off and Landing aircraft  
 
-**Major Components**
+## Major Components 
 1. Airframe - Physical Structure of the aircraft  
 2. Fuselage - Main body of the aircraft  
 3. Wing - Surface that generates aerodynamic lift  
@@ -38,23 +38,23 @@ Eg - Military survillance drones, Delivery drones, Agricultural spraying drones
 3. Hybrid VTOL aircraft  
 
 
-1..  *Fixed-wing aircraft*  
+## 1..  *Fixed-wing aircraft*  
 It generates lift primarily through its wings as it moves through the air
 The wings have an aerodynamic shape called an airfoil.
 When the aircraft moves forward, air flows around the wings, generating aerodynamic lift
 
-**How does it fly?**  
+### How does it fly?  
 ![alt text]<img src="image-1.png" alt="Screenshot 1" width="400">  
 
-Consider the four primary forces:
-Lift - Acts upward, perpendicular to the relative airflow
-Weight - Acts downward due to gravity
-Thrust - Propels the aircraft forward
-Drag - Opposes forward movement
+Consider the four primary forces:  
+Lift - Acts upward, perpendicular to the relative airflow  
+Weight - Acts downward due to gravity  
+Thrust - Propels the aircraft forward  
+Drag - Opposes forward movement  
 
 During steady level flight, L is approximately equal to W and T is aproximately equal to D.
 
-**What is Roll, Pitch and Yaw?**  
+### What is Roll, Pitch and Yaw?   
 ![alt text]<img src="image-3.png" alt="Screenshot 3" width="400">  
 
 1. Roll - Tilting side to side (banking). It rotates around the front to back (longitudinal axis), to understand this keep looking straight and tilt your right ear toward your right shoulder and left ear to left shoulder
@@ -63,23 +63,23 @@ During steady level flight, L is approximately equal to W and T is aproximately 
 
 3. Yaw - Swinging the nose left or right, to understand this turn your chin left and right to look over each shoulde, your nose swings side to side while staying level.
 
-**How does it control its movement?**  
+### How does it control its movement?  
 ![alt text]<img src="image-2.png" alt="Screenshot 2" width="400">  
 
-Fixed-wing aircraft generally uses three primary control surfaces: 
-Ailerons control Roll
-Elevator controls Pitch
-Rudder controls Yaw 
+Fixed-wing aircraft generally uses three primary control surfaces:  
+Ailerons control Roll  
+Elevator controls Pitch  
+Rudder controls Yaw   
 Eg- when the aircraft needs to roll right, the ailerons produce a difference in lift between the two wings.
 
-**Advantages** 
+### Advantages   
 1. High aerodynamic efficiency
 2. Longer flight endurance
 3. Greater range for a given energy capacity
 4. Suitable for covering large geographical areas
 5. Efficient at sustained forward flight
 
-**Disadvantages**
+### Disadvantages
 1. Cannot normally take off vertically
 2. Requires a runway or launching mechanism
 3. Cannot hover in a place
@@ -87,12 +87,12 @@ Eg- when the aircraft needs to roll right, the ailerons produce a difference in 
 
 
 
-2..  *Multirotor Aircraft*  
+## 2..  *Multirotor Aircraft*  
 It generates thrust using multiple rotating propellers.
 Unlike Fixed wing aircraft, it doesn't depend on forward movement to generate the primary force required ro remain airborne.
 It can hover by generating aufficient upward thrust.
 
-**How does it fly?** 
+### How does it fly?
 ![alt text]<img src="image-4.png" alt="Screenshot 4" width="400">  
 
 Consider a quadcopter with four motors:
@@ -104,18 +104,18 @@ The flight controller adjusts the rotational speed of individual motors to contr
 
 3. Yaw (spinning in place) - Since the diagonal motors spin in opposite directions, speeding on diagonal pair while slowing the other creates a troque imbalance.
 
-**How does it hover?**
+### How does it hover?
 For a stationary hover, total Thrust should be equal to total Weight
 For a four-motor quadcopter with equal thrust distribution, T1=T2=T3=T4 = W/4
 
-**Advantages**
+### Advantages
 1. Vertical takeoff and landing
 2. Ability to hover
 3. Excellent manoeuvrability
 4. Can operate in relatively confined spaces
 5. Mechanically simpler airframe than many hybrid VTOL designs
 
-**Disadvantages**
+### Disadvantages
 1. Lower endurance compared with efficient fixed-wing aircraft
 2. Higher energy consumption during hovering
 3. Limited range 
@@ -123,7 +123,7 @@ For a four-motor quadcopter with equal thrust distribution, T1=T2=T3=T4 = W/4
 5. Battery capacity places a significant constraint on flight time
 
 
-3..  *Hybrid VTOL aircraft*  
+## 3..  *Hybrid VTOL aircraft*  
 It combines the advantages of fixed-wing and multirotoe aircraft
 It can :
 take off vertically like multirotor
@@ -134,7 +134,7 @@ land vertically without requiring a runway
 
 *Cruise is the main, steady middle phase of a flight starting after the plane levels off from its climb ad ending when it descends toward its destination, during this phase lift equals weight and thrust equals drag keeping airspeed and altitude stable.*
 
-**How does a hybrid VTOL work?**  
+### How does a hybrid VTOL work?  
 ![alt text]<img src="image-5.png" alt="Screenshot 6" width="400">  
 
 It generally contains: 
@@ -144,7 +144,7 @@ It generally contains:
 4. A flight controller for managing flight modes and transitions
 5. ESCs for controlling the electric motors 
 
-**It operates in three major phases**
+### It operates in three major phases
 
 Phase 1 - Vertical takeoff
 Vertical lift motors generate enough thrust to overcome the aircraft's weight. The aircraft climbs vertically and can hover.
@@ -157,14 +157,14 @@ The aircraft flies primarily like a fixed-wing aircraft. The wings generate most
 
 For landing, the sequence is reversed - the aircraft reduces forward speed, reactivated its vertical lift system and descends vertically.
 
-**Advantages**
+### Advantages
 1. Vertical takeoff and landing
 2. Ability to hover
 3. Better cruise efficiency than conventional multirotor
 4. Longer potential range than a comparable moltirotor
 5. Can operate without conventional runways
 
-**Disadvantages**
+### Disadvantages
 1. More complicated mechanical and electrical architecture
 2. Higher weight due to additional propulsion components 
 3. Complex flight-control and transition logic 
