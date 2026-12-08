@@ -105,7 +105,7 @@ The flight controller adjusts the rotational speed of individual motors to contr
 3. Yaw (spinning in place) - Since the diagonal motors spin in opposite directions, speeding on diagonal pair while slowing the other creates a troque imbalance.
 
 ### How does it hover?
-For a stationary hover, total Thrust should be equal to total Weight
+For a stationary hover, total Thrust should be equal to total Weight  
 For a four-motor quadcopter with equal thrust distribution, T1=T2=T3=T4 = W/4
 
 ### Advantages
