@@ -133,7 +133,7 @@ use aerodynamic wing lift during cruise
 transition back into vertical flight  
 land vertically without requiring a runway
 
-*Cruise is the main, steady middle phase of a flight starting after the plane levels off from its climb ad ending when it descends toward its destination, during this phase lift equals weight and thrust equals drag keeping airspeed and altitude stable.*
+*Cruise is the main, steady middle phase of a flight starting after the plane levels off from its climb ad ending when it descends toward its destination, during this phase lift equals weight and thrust equals drag keeping airspeed and altitude stable.*  
 
 ### How does a hybrid VTOL work?  
 <img src="image-5.png" alt="Screenshot 6" width="400">  
@@ -170,8 +170,23 @@ For landing, the sequence is reversed - the aircraft reduces forward speed, reac
 2. Higher weight due to additional propulsion components 
 3. Complex flight-control and transition logic 
 4. More demanding power distribution
-5. Requires careful coordination between propulsion systems
+5. Requires careful coordination between propulsion systems  
 
+## Aircraft Comparison Table  
+
+|Parameter        | Fixed Wing | Mutirotor | Hybrid VTOL |  
+| --------------- | ---------- | --------- | ----------- |  
+|Vertical Takeoff |     No     |    Yes    |     Yes     |  
+|Hovering         |     No     |    Yes    |     Yes     |  
+|Forward Flight   |  Excellent |  Possible |  Excellent  |  
+|Cruise efficiency|    High    | Low | High| 
+|Mechanical Complexity| Low-moderate| Moderate | High|
+|Flight-control Complexity| Moderate| Moderate| High|
+|Endurance potential| High | Low | High |
+|Runway Requirement | Yes | No| Yes|
+
+### Conclusion
+Hybrid VTOL combines vertical takeoff and landing capabilities with fixed-wing cruise efficiency, making it suitable for missions which requires both the capabilities. 
 
 # Pegasus Project
 
