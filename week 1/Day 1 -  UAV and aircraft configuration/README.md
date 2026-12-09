@@ -1,4 +1,4 @@
-Day1 : UAVs and Aircraft Configurations
+**Day1 : UAVs and Aircraft Configurations**
 
 # What is UAV?
 
