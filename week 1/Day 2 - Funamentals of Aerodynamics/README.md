@@ -146,11 +146,14 @@ Unlike a flixed-wing aircraft, it doesnt need forward airspeed to generate the p
 <img src="image-8.png" alt="img8" width="350">  
 
 **Weight** - Always acts straight downward toward the center of the Earth (gravity) from the multirotor's center of gravity, regardless of how the drone is tilted.  
+
 **Thrust** - Always acts perpendicular to the plane of the rotors (pointing straight "up" relative to the drone's own frame).  
 In a hover: Thrust points straight up.  
 In forward/sideways flight: When the multirotor pitches or rolls, the thrust vector tilts in the direction of travel.  
+
 **Lift** -  Acts straight upward (vertically opposite to weight) to keep the aircraft aloft.  
 On a multirotor, lift is not a separate mechanical force from thrust, it is the vertical component of the total thrust vector.    
+
 **Drag** - Always acts directly opposite to the direction of motion (or relative wind).  
 • Ascending: Drag points straight down.  
 • Descending: Drag points straight up.  
