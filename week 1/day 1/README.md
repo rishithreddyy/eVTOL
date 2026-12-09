@@ -125,12 +125,12 @@ For a four-motor quadcopter with equal thrust distribution, T1=T2=T3=T4 = W/4
 
 
 ## 3..  *Hybrid VTOL aircraft*  
-It combines the advantages of fixed-wing and multirotoe aircraft
-It can :
-take off vertically like multirotor
-transition into forward flight 
-use aerodynamic wing lift during cruise
-transition back into vertical flight
+It combines the advantages of fixed-wing and multirotoe aircraft  
+It can :  
+take off vertically like multirotor  
+transition into forward flight  
+use aerodynamic wing lift during cruise  
+transition back into vertical flight  
 land vertically without requiring a runway
 
 *Cruise is the main, steady middle phase of a flight starting after the plane levels off from its climb ad ending when it descends toward its destination, during this phase lift equals weight and thrust equals drag keeping airspeed and altitude stable.*
