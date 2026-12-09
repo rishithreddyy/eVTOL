@@ -3,7 +3,8 @@ Day1 : UAVs and Aircraft Configurations
 # What is UAV?
 
 UAV - Unmanned Aerial Vehicle 
-It is an aircraft that operates without a pilot onboard. It is either controlled remotely by a human operator or flies autonomously using onboard sensors and navigation systems.
+It is an aircraft that operates without a pilot onboard.  
+It is either controlled remotely by a human operator or flies autonomously using onboard sensors and navigation systems.  
 Eg - Military survillance drones, Delivery drones, Agricultural spraying drones
 
 ## Terminologies related to UAV
@@ -44,7 +45,7 @@ The wings have an aerodynamic shape called an airfoil.
 When the aircraft moves forward, air flows around the wings, generating aerodynamic lift
 
 ### How does it fly?  
-![alt text]<img src="image-1.png" alt="Screenshot 1" width="400">  
+<img src="image-1.png" alt="Screenshot 1" width="400">  
 
 Consider the four primary forces:  
 Lift - Acts upward, perpendicular to the relative airflow  
@@ -55,7 +56,7 @@ Drag - Opposes forward movement
 During steady level flight, L is approximately equal to W and T is aproximately equal to D.
 
 ### What is Roll, Pitch and Yaw?   
-![alt text]<img src="image-3.png" alt="Screenshot 3" width="400">  
+<img src="image-3.png" alt="Screenshot 3" width="400">  
 
 1. Roll - Tilting side to side (banking). It rotates around the front to back (longitudinal axis), to understand this keep looking straight and tilt your right ear toward your right shoulder and left ear to left shoulder
 
@@ -64,7 +65,7 @@ During steady level flight, L is approximately equal to W and T is aproximately 
 3. Yaw - Swinging the nose left or right, to understand this turn your chin left and right to look over each shoulde, your nose swings side to side while staying level.
 
 ### How does it control its movement?  
-![alt text]<img src="image-2.png" alt="Screenshot 2" width="400">  
+<img src="image-2.png" alt="Screenshot 2" width="400">  
 
 Fixed-wing aircraft generally uses three primary control surfaces:  
 Ailerons control Roll  
@@ -93,7 +94,7 @@ Unlike Fixed wing aircraft, it doesn't depend on forward movement to generate th
 It can hover by generating aufficient upward thrust.
 
 ### How does it fly?
-![alt text]<img src="image-4.png" alt="Screenshot 4" width="400">  
+<img src="image-4.png" alt="Screenshot 4" width="400">  
 
 Consider a quadcopter with four motors:
 The flight controller adjusts the rotational speed of individual motors to control the aircraft
@@ -135,7 +136,7 @@ land vertically without requiring a runway
 *Cruise is the main, steady middle phase of a flight starting after the plane levels off from its climb ad ending when it descends toward its destination, during this phase lift equals weight and thrust equals drag keeping airspeed and altitude stable.*
 
 ### How does a hybrid VTOL work?  
-![alt text]<img src="image-5.png" alt="Screenshot 6" width="400">  
+<img src="image-5.png" alt="Screenshot 6" width="400">  
 
 It generally contains: 
 1. Fixed wings for aerodynamic lift
@@ -175,7 +176,7 @@ For landing, the sequence is reversed - the aircraft reduces forward speed, reac
 # Pegasus Project
 
 Basic understanding of Pegasus Project  
-![alt text]<img src="image-6.png" alt="Screenshot 6" width="400">  
+<img src="image-6.png" alt="Screenshot 6" width="400">  
 
 A typical hybrid VTOL aircraft can be divided into these subsystems: 
 1. Airframe - Structural support 
