@@ -237,47 +237,10 @@ Eg - Sensors → FLight controller → ESCs
 
 ## UAV System Architecture  
 
+<img src="image-10.png" width="350">  
 
-                 GROUND CONTROL STATION  
-                          |  
-                       Telemetry  
-                          |  
-                  TELEMETRY MODULE  
-                          |  
-                          v  
-+------------------------------------------------+  
-|                  FLIGHT CONTROLLER             |  
-|                                                |  
-|  +-----------+   +-------------------------+   |  
-|  |    IMU    |-->|                         |   |  
-|  +-----------+   |                         |   |  
-|                  |    AUTOPILOT SOFTWARE   |   |  
-|  +-----------+   |                         |   |  
-|  |    GPS    |-->|                         |   |  
-|  +-----------+   |                         |   |  
-|                  +-------------------------+   |  
-|                              |                 |  
-+------------------------------|-----------------+  
-                               |   
-                        Motor Commands  
-                               |  
-                  +------------+------------+  
-                  |            |            |  
-                 ESC 1        ESC 2        ESC 3...  
-                  |            |            |  
-                Motor 1      Motor 2      Motor 3...  
-                  |            |            |  
-               Propeller    Propeller    Propeller  
-  
-BATTERY  
-   |  
-   v  
-POWER DISTRIBUTION  
-   |  
-   +----> ESCs  
-   |  
-   +----> Voltage Regulators  
-                 |  
-                 +----> Flight Controller  
-                 +----> GPS / Sensors  
-                 +----> Telemetry  
+• Sensors provide information to the flight controller  
+• The flight controller processes information and generates motor commands  
+• ESCs control the motors.  
+• The battery provides electrical energy.  
+• The GCS provides an external monitoring and mission interface.  
