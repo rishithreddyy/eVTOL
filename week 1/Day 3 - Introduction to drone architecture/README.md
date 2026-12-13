@@ -113,7 +113,7 @@ BLDC - Brushless Direct Current Motor
 It converts electrical energy into mechanical rotational energy.  
 In a drone, the motor rotates a propeller, which accelerates air and generates thrust.  
 
-<img src="image-4.png" width="350">  
+<img src="image-14.png" width="350">
 
 A typical drone BLDC motor consists of:  
 **Stator** - Stationary part containing windings.  
