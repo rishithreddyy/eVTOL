@@ -29,7 +29,7 @@ A terminal is a text-based interface through which you interact with your interf
 
 **What is Git?**  
 Git is a distributed version control system.  
-It tracks changes made your files over time.  
+It tracks changes made to your files over time.  
 With Git, you can inspect previous versions and recover an earlier working vesion.  
 
 ## GitHub  
@@ -135,15 +135,13 @@ Output
 
 A function is a reusable block of code designed to perform a particular task.  
 
-def power(voltage, current):  
-    power = voltage * current  
-    return power  
-result = power(14.8, 20)  
-print(result)  
-
-Output : 296.0  
+def calculatepower(): 
+    voltage = float(input("Enter voltage: "))
+    current = float(input("Enter current: "))
+    power = voltage * current
+    print("Power:", power)
+calculatepower()
 
 def: defines a function  
-power : is function name  
+calculatepower : is function name  
 voltage and current : parameters  
-return : sends the calculated result back to the calling code  
