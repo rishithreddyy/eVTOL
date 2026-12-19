@@ -135,12 +135,12 @@ Output
 
 A function is a reusable block of code designed to perform a particular task.  
 
-def calculatepower(): 
-    voltage = float(input("Enter voltage: "))
-    current = float(input("Enter current: "))
-    power = voltage * current
-    print("Power:", power)
-calculatepower()
+def calculatepower():  
+    voltage = float(input("Enter voltage: "))  
+    current = float(input("Enter current: "))  
+    power = voltage * current  
+    print("Power:", power)  
+calculatepower()  
 
 def: defines a function  
 calculatepower : is function name  
