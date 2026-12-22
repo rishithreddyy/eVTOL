@@ -130,6 +130,7 @@ The flight ocntroller receives information about the aircraft's physical conditi
 |Magnetometer|Magnetic field|Heading estimation|  
 |Barometer|Atmospheric pressure|Altitude estimation|  
 |GPS|Position,velocity and time|Navigation and position holding|  
+
 The autopilot combines measurements from different sensors to estimate the aircraft's state.  
 
 ## Control processing  
