@@ -214,3 +214,9 @@ The communication could work as:
 4. Jetson communicates with ArduPilot using MAVLink  
 5. ArduPilot evaluates the received command or request  
 6. The autopilot continues managing flight stabilization and actuator control.  
+
+# Practical task  
+
+1. Open Ubuntu and Mission Planner 
+2. Go to setup and click on advanced 
+3. Select MAVLink Inspector and inspects the required messages.  
