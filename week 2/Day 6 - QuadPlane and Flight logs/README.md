@@ -184,4 +184,4 @@ It helps engineers understand:
 • -f quadplane - Loads the QuadPlane simulation model  
 • --console - Opens MAVProxy console  
 • --map - Opens the simulation map  
-
+3. Confirm that the ArduPlane simulation has QuadPlane functionality enabled **param show Q_ENABLE** output **Q_ENABLE 1**  
