@@ -291,3 +291,19 @@ It can also be used for MAVLink communication.
 
 # PID Simulator  
 
+https://pknessness.github.io/pid_sim/pid.html  
+
+**Experiment-1: Increase K<sub>p</sub> keeping others 0**  
+Increasing the proportional gain made the system respond faster and reduced the steady-state error. However, excessive proportional gain caused increased overshoot and oscillations. This demonstrates that the proportional controller improves response speed but can reduce system stability when its gain is too high.  
+
+**Experiment-2: Increase K<sub>i</sub>, keep K<sub>p</sub> constant and K<sub>d</sub>=0**  
+Increasing the integral gain caused the controller to accumulate past errors and produce a stronger corrective response. However, the selected integral gain resulted in significant overshoot and sustained oscillations. The system did not settle at the desired setpoint, demonstrating that excessive integral gain can reduce system stability and may cause integral windup.  
+
+**Experiment-3: Increase K<sub>d</sub>, keep K<sub>p</sub> constant and K<sub>i</sub>=0**  
+Increasing the derivative gain introduced a strong response to the rate of change of error. Although the system eventually approached the desired setpoint with very little overshoot, the control output exhibited significant oscillations. This demonstrates that excessive derivative gain can produce an erratic control signal and increase stabilization time.  
+
+**Experiment-4: High K<sub>p</sub> keeping others 0**  
+Increasing the proportional gain to 5 strengthened the controller's response to the instantaneous error. The system reached the desired setpoint with very little overshoot and maintained a relatively stable response.  
+
+**Experiment-5: Adjust all 3 values simultaneously**  
+In the combined PID experiment, proportional, integral and derivative gains were activated simultaneously. The proportional term responded to the instantaneous error, the integral term accumulated past errors, and the derivative term responded to the rate of error change. The system reached and stabilized around the desired setpoint of 100. The control output exhibited relatively small fluctuations, demonstrating the combined effect of the three PID components.  
