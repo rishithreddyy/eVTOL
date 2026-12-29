@@ -40,7 +40,11 @@ Parameters:
 # Practical Work  
   
 A waypoint is a predefined geographical location that the aircraft is instructed to reach.  
-Example:  
+
+1. Navigate to ArduPilot directry: **cd ~/ardupilot/ArduCopter**  
+2. Launch SITL: **../Tools/autotest/sim_vehicle.py --console --map**  
+3. Open missiom planner  
+
 |Waypoint|Purpose|Altitude|  
 |-|-|-|  
 |WP1|Takeoff|10m|  
@@ -48,8 +52,3 @@ Example:
 |WP3|Turn towards another location|10m|  
 |WP4|Return towards starting location|10m|  
 |WP5|Land|0m|  
-  
-
-1. Navigate to ArduPilot directry: **cd ~/ardupilot/ArduCopter**  
-2. Launch SITL: **../Tools/autotest/sim_vehicle.py --console --map**  
-
