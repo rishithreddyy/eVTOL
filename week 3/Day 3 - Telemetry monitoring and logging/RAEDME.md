@@ -27,6 +27,7 @@ These parameters tell us where the aircraft is and how high it is flying.
 |Latitude|North-south geographical position|Degrees|  
 |Longitude|East–west geographical position|Degrees|  
 |Relative altitude|Height relative to home/reference altitude|Metres|  
+
 In MAVLink, we obtain these values from: GLOBAL_POSITION_INT (Message ID 33)  
 Important fields:  
 msg.lat  
@@ -65,6 +66,7 @@ These represent the aircraft's orientation.
 |Roll|Rotation around longitudinal axis|Radians|    
 |Pitch|Rotation around lateral axis|Radians|  
 |Yaw|Rotation around vertical axis|Radians|  
+
 We obtain these from the ATTITUDE message (Message ID 30).  
 msg.roll  
 msg.pitch  
