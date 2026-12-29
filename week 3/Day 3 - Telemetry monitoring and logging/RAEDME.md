@@ -229,6 +229,65 @@ with open("telemetry_log.csv", "w", newline="") as file:
 print("\n60-second telemetry recording completed!")  
 print("File saved as telemetry_log.csv")  
 3. Execute the program **python telemetry_logger.py**
-4. Ouput  
+4. Output  
 60-second telemetry recording completed!  
 File saved as telemetry_log.csv  
+5. **cd ~** 
+6. **ls -lh telemetry_log.csv**   
+7. **head -n 5 telemetry_log.csv**, this displays the column headings and first four telemetry records.  
+8. **wc -l telemetry_log.csv**, confirms that data has been recorded.  
+9. **nano ~/telemetry_plot.py**   
+10. import csv  
+import matplotlib.pyplot as plt  
+from datetime import datetime  
+
+timestamps = []  
+altitudes = []  
+speeds = []  
+
+with open("/home/rishithreddyy/telemetry_log.csv", "r") as file:  
+    reader = csv.DictReader(file)  
+
+    for row in reader:  
+        timestamps.append(  
+            datetime.fromisoformat(row["Timestamp"])  
+        )
+        altitudes.append(float(row["Relative_Altitude_m"]))  
+        speeds.append(float(row["Ground_Speed_mps"]))  
+
+start = timestamps[0]  
+
+elapsed = [  
+    (t - start).total_seconds()  
+    for t in timestamps  
+]  
+
+# Altitude graph
+plt.figure(figsize=(10, 5))  
+plt.plot(elapsed, altitudes, marker='.')  
+plt.xlabel("Time (seconds)")  
+plt.ylabel("Altitude (m)")  
+plt.title("UAV Altitude vs Time")  
+plt.grid()  
+plt.savefig("/home/rishithreddyy/altitude_plot.png")  
+plt.close()  
+
+# Ground speed graph  
+plt.figure(figsize=(10, 5))  
+plt.plot(elapsed, speeds, marker='.')  
+plt.xlabel("Time (seconds)")  
+plt.ylabel("Ground Speed (m/s)")  
+plt.title("UAV Ground Speed vs Time")  
+plt.grid()  
+plt.savefig("/home/rishithreddyy/ground_speed_plot.png")  
+plt.close()  
+
+print("Both graphs generated successfully!")  
+11. Save it 
+12. Execute **python ~/telemetry_plot.py**  
+output: Both graphs generated successfully  
+13. If graphs doesn't appear execute  
+explorer.exe "$(wslpath -w ~/altitude_plot.png)" and   
+explorer.exe "$(wslpath -w ~/ground_speed_plot.png)"  
+<img src="ground_speed_plot.png" width ="350">   
+<img src="altitude_plot.png" width="350">  
