@@ -72,5 +72,9 @@ The actual aircraft flies using its physical flight conroller, sensors, motors, 
 4. Navigate to autopilot, **cd ~/ardupilot**  
 *cd-change directory, ~ - ubuntu home directory*  
 5. Navigate to arducoptor, **cd ~/ardupilot/ArduCopter**  
-6. Verify the SITL launcher, **ls ../Tools/autotest/sim_vehicle.py**  
-7. Execute the launch command, **../Tools/autotest/sim_vehicle.py --console --map**  
+6. Execute the launch command, **../Tools/autotest/sim_vehicle.py --console --map**  
+• sim_vehicle.py - Starts the ArduPilot SITL simulation  
+• --console - Opens the MAVProxy telemetry console  
+• --map - Opens the simulated vehicle map  
+7. Open mission planner  
+8. Verify HUD and telemetry  
